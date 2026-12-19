@@ -1,2 +1,11 @@
-# jornalismo-em-audio
-Jornalismo em áudio: notícias e teoria a cada quinze dias. Artur Araújo, PUC-Campinas.
+# Jornalismo em áudio
+
+Rádio, podcast, reportagem sonora e voz sintética: notícias do jornalismo em áudio e leituras acadêmicas para entendê-las, conferidas em fonte. Nova leva a cada quinze dias, com post correspondente no blog.
+
+Página: https://araujofamilia.github.io/jornalismo-em-audio/
+
+Blog: https://professorarturaraujo.com/tag/jornalismo-em-audio/
+
+Artur Araújo, Jornalismo, PUC-Campinas.
+
+Site feito com apoio de IA, sob supervisão do professor Artur Araujo.
